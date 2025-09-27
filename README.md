@@ -33,6 +33,17 @@ A lightweight iOS app for travelers to Japan that helps communicate destination 
 - Payment methods (Suica/PASMO, cash, cards)
 - Fallback strategies if driver can't read English
 
+## 📱 Screenshots
+
+<div align="center">
+  <img src="screenshots/form-view.png" alt="Form View" width="280"/>
+  <img src="screenshots/driver-card.png" alt="Driver Card" width="280"/>
+  <img src="screenshots/fullscreen-driver.png" alt="Full Screen Driver View" width="280"/>
+  <img src="screenshots/settings-view.png" alt="Settings View" width="280"/>
+</div>
+
+*Screenshots showing the main app interface - Form input, Driver card display, and full-screen mode*
+
 ## Offline Constraints
 
 - **Fully offline** - No internet connection required
